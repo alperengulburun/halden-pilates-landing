@@ -3,6 +3,8 @@
 A conversion-focused landing page for a (fictional) boutique Pilates studio, built as a portfolio project.
 The goal of the page is one action: **book a free trial class**.
 
+**Live demo:** https://halden-pilates-landing.vercel.app
+
 **Stack:** Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · Server Actions
 
 ## What's inside
